@@ -1,0 +1,3 @@
+Analyzing week4...                                              
+No issues found! (ran in 3.7s)
+analyze exit=0

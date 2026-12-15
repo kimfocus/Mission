@@ -1,0 +1,13 @@
+
+00:00 +0: loading /workspace/gwaje/week4/test/golden_test.dart                                                                                                                                         
+00:01 +0: loading /workspace/gwaje/week4/test/golden_test.dart                                                                                                                                         
+00:02 +0: loading /workspace/gwaje/week4/test/golden_test.dart                                                                                                                                         
+00:02 +0: AC1: 첫 화면 배치를 캡처한다                                                                                                                                                                           
+00:03 +0: AC1: 첫 화면 배치를 캡처한다                                                                                                                                                                           
+00:03 +1: AC1: 첫 화면 배치를 캡처한다                                                                                                                                                                           
+00:03 +1: AC2: 스크롤 뒤 화면을 캡처한다                                                                                                                                                                          
+00:03 +2: AC2: 스크롤 뒤 화면을 캡처한다                                                                                                                                                                          
+00:03 +2: AC3: 버튼 동작 뒤 화면을 캡처한다                                                                                                                                                                        
+00:03 +3: AC3: 버튼 동작 뒤 화면을 캡처한다                                                                                                                                                                        
+00:03 +3: All tests passed!                                                                                                                                                                            
+golden-update exit=0
