@@ -98,7 +98,7 @@ expect(sessionCount(tester), 4);
 | **확인 기준(검사 방식 선택 이유)** | 위 6장. AC2는 위젯, 계산 규칙은 단위. 통합 테스트는 기기가 없어 **0건(미실행)** |
 | **스킬 경로** | [`../week10/.agents/skills/prd-check/SKILL.md`](../week10/.agents/skills/prd-check/SKILL.md) — 1단계(PRD ID·AC 문장 읽기) → 3단계(`Key`로 화면 확인) → 4단계(`format`/`analyze`/`test`) 순서를 그대로 따랐다. 함께 쓴 정책: [`../week10/AGENTS.md`](../week10/AGENTS.md)(검사 순서·상태 표기 규칙) |
 | **쓰지 않은 스킬** | 이 과제에서 사용하지 않은 스킬(브라우저·배포 관련)은 없다 — 이번 작업은 저장소 안의 코드·테스트·로그만 다뤘다 |
-| **변경 커밋** | `test: add study_stats unit tests with AAA (week13)` — `week10/test/unit/study_stats_test.dart` 신규, 문서 `week13/` 추가 |
+| **변경 커밋** | `4e2e16f` — `test: add study_stats unit tests with AAA (week13)` — `week10/test/unit/study_stats_test.dart` 신규, 문서 `week13/` 추가 |
 | **교재 기준 대조** | 교재 원문을 확인하지 못해 **미확인**이다. 읽게 되면 이 사례의 AAA 구간 표기를 교재 기준으로 다시 대조한다(`reading.md` 각주 1) |
 
 ## 9. 이번 작업에서 실제로 드러난 문제

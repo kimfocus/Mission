@@ -13,7 +13,7 @@
 | ② 컨텍스트 묶음 | [`context-pack.md`](context-pack.md) | 다음 작업 하나("타이머로 기록하기")의 5항목 + 자료표·자료 충돌 |
 | ③ 검토와 인계 | [`review-handoff.md`](review-handoff.md) | 검토 방식·지적 9건의 채택/보류/거절·검증 상태·다음 작업자 5줄 |
 | ④ 중간평가 준비표 | [`midterm-plan.md`](midterm-plan.md) | 1~7주차 복습 질문·현재 상태·보완 계획 |
-| ⑤ 저장소·커밋 | https://github.com/kimfocus/gwaje/tree/main/week7 · `docs: plan personal app MVP and next AI task (week7)` | |
+| ⑤ 저장소·커밋 | https://github.com/kimfocus/gwaje/tree/main/week7 · `7c04019` — `docs: plan personal app MVP and next AI task (week7)` | |
 
 ## 2. 한눈에 보는 아이디어
 

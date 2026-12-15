@@ -24,7 +24,7 @@
 | **실행 근거** — 기대·실제 결과와 판정, 화면이나 출력 | `application.md` 4·5장 표 · `evidence/test_ac2_add.txt` · `week10/evidence/ac2_added.png` |
 | **확인 기준** — 검사 방식의 선택 이유 | `application.md` 6장(위젯을 고른 이유, 단위가 맡는 부분, 반대를 택하면 놓치는 것) |
 | **확인 기준** — 스킬 경로 | `application.md` 8장 · [`../week10/.agents/skills/prd-check/SKILL.md`](../week10/.agents/skills/prd-check/SKILL.md) |
-| **확인 기준** — 변경 커밋 | `application.md` 8장 · `test: add study_stats unit tests with AAA (week13)` |
+| **확인 기준** — 변경 커밋 | `application.md` 8장 · `4e2e16f` — `test: add study_stats unit tests with AAA (week13)` |
 | 수동 검사와 자동 테스트의 구분 | `application.md` 7장(수동 **미실행**) |
 | 실행 못 한 것은 채우지 않고 시도·오류 지점·재개 조건 기록 | `reading.md` 0장·각주 1, `application.md` 7·8장 |
 

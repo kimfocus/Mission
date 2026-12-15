@@ -46,7 +46,7 @@
 
 - **LAB-AC1~LAB-AC6:** 아래 표
 - **본인 개인 저장소 링크:** https://github.com/kimfocus/gwaje (`week7/`)
-- **의미 있는 커밋:** `docs: plan personal app MVP and next AI task (week7)`
+- **의미 있는 커밋:** `7c04019` — `docs: plan personal app MVP and next AI task (week7)`
 
 | LAB-AC | 완료 기준 | 증거 | 판정 |
 |---|---|---|---|
