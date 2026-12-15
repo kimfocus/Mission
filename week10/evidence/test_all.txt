@@ -1,0 +1,74 @@
+
+00:00 +0: loading /workspace/gwaje/week10/test/unit/study_stats_test.dart                                                                                                                              
+00:01 +0: loading /workspace/gwaje/week10/test/unit/study_stats_test.dart                                                                                                                              
+00:02 +0: loading /workspace/gwaje/week10/test/unit/study_stats_test.dart                                                                                                                              
+00:02 +0: /workspace/gwaje/week10/test/unit/study_stats_test.dart: totalMinutes — 합계 세션이 없으면 0분이다                                                                                                      
+00:02 +1: /workspace/gwaje/week10/test/unit/study_stats_test.dart: totalMinutes — 합계 세션이 없으면 0분이다                                                                                                      
+00:02 +1: /workspace/gwaje/week10/test/unit/study_stats_test.dart: totalMinutes — 합계 세 개의 분을 모두 더한다                                                                                                    
+00:02 +2: /workspace/gwaje/week10/test/unit/study_stats_test.dart: totalMinutes — 합계 세 개의 분을 모두 더한다                                                                                                    
+00:02 +2: /workspace/gwaje/week10/test/unit/study_stats_test.dart: sessionsOn · totalMinutesOn — 오늘만 세기 같은 날짜의 세션만 고른다                                                                                 
+00:02 +3: /workspace/gwaje/week10/test/unit/study_stats_test.dart: sessionsOn · totalMinutesOn — 오늘만 세기 같은 날짜의 세션만 고른다                                                                                 
+00:02 +3: /workspace/gwaje/week10/test/unit/study_stats_test.dart: sessionsOn · totalMinutesOn — 오늘만 세기 다른 날 세션은 오늘 합계에 들어가지 않는다                                                                       
+00:02 +4: /workspace/gwaje/week10/test/unit/study_stats_test.dart: sessionsOn · totalMinutesOn — 오늘만 세기 다른 날 세션은 오늘 합계에 들어가지 않는다                                                                       
+00:02 +4: /workspace/gwaje/week10/test/unit/study_stats_test.dart: sessionsOfSubject · minutesBySubject — 과목 구분 null이면 전체, 과목 id면 그 과목만 고른다                                                            
+00:02 +5: /workspace/gwaje/week10/test/unit/study_stats_test.dart: sessionsOfSubject · minutesBySubject — 과목 구분 null이면 전체, 과목 id면 그 과목만 고른다                                                            
+00:02 +5: /workspace/gwaje/week10/test/unit/study_stats_test.dart: sessionsOfSubject · minutesBySubject — 과목 구분 과목별 합계를 세션에 있는 과목만 담아 돌려준다                                                             
+00:02 +6: /workspace/gwaje/week10/test/unit/study_stats_test.dart: sessionsOfSubject · minutesBySubject — 과목 구분 과목별 합계를 세션에 있는 과목만 담아 돌려준다                                                             
+00:02 +6: /workspace/gwaje/week10/test/unit/study_stats_test.dart: remainingMinutes — 남은 시간 목표에서 한 만큼을 뺀다                                                                                              
+00:02 +7: /workspace/gwaje/week10/test/unit/study_stats_test.dart: remainingMinutes — 남은 시간 목표에서 한 만큼을 뺀다                                                                                              
+00:02 +7: /workspace/gwaje/week10/test/unit/study_stats_test.dart: remainingMinutes — 남은 시간 목표를 채우면 0분이고, 넘겨도 음수를 돌려주지 않는다                                                                             
+00:02 +8: /workspace/gwaje/week10/test/unit/study_stats_test.dart: remainingMinutes — 남은 시간 목표를 채우면 0분이고, 넘겨도 음수를 돌려주지 않는다                                                                             
+00:02 +8: /workspace/gwaje/week10/test/unit/study_stats_test.dart: achievementRatio · achievementPercent — 달성률 75/120은 0.625, 화면 표시는 63%다                                                              
+00:02 +9: /workspace/gwaje/week10/test/unit/study_stats_test.dart: achievementRatio · achievementPercent — 달성률 75/120은 0.625, 화면 표시는 63%다                                                              
+00:02 +9: /workspace/gwaje/week10/test/unit/study_stats_test.dart: achievementRatio · achievementPercent — 달성률 초과 달성은 1.0(100%)로 자른다                                                                   
+00:02 +10: /workspace/gwaje/week10/test/unit/study_stats_test.dart: achievementRatio · achievementPercent — 달성률 초과 달성은 1.0(100%)로 자른다                                                                  
+00:02 +10: /workspace/gwaje/week10/test/unit/study_stats_test.dart: achievementRatio · achievementPercent — 달성률 목표가 0 이하이거나 기록이 없으면 0이다                                                                
+00:02 +11: /workspace/gwaje/week10/test/unit/study_stats_test.dart: achievementRatio · achievementPercent — 달성률 목표가 0 이하이거나 기록이 없으면 0이다                                                                
+00:02 +11: /workspace/gwaje/week10/test/unit/study_stats_test.dart: formatMinutes — 표시 문구 60분 미만은 분, 60분 이상은 시간으로 나눈다                                                                                  
+00:02 +12: /workspace/gwaje/week10/test/unit/study_stats_test.dart: formatMinutes — 표시 문구 60분 미만은 분, 60분 이상은 시간으로 나눈다                                                                                  
+00:02 +12: /workspace/gwaje/week10/test/unit/study_stats_test.dart: validateMinutes — 입력 규칙(1~240) 빈 값과 공백은 안내 문구를 돌려준다                                                                                
+00:02 +13: /workspace/gwaje/week10/test/unit/study_stats_test.dart: validateMinutes — 입력 규칙(1~240) 빈 값과 공백은 안내 문구를 돌려준다                                                                                
+00:02 +13: /workspace/gwaje/week10/test/unit/study_stats_test.dart: validateMinutes — 입력 규칙(1~240) 숫자가 아니면 숫자 안내를 돌려준다                                                                                 
+00:02 +14: /workspace/gwaje/week10/test/unit/study_stats_test.dart: validateMinutes — 입력 규칙(1~240) 숫자가 아니면 숫자 안내를 돌려준다                                                                                 
+00:02 +14: /workspace/gwaje/week10/test/unit/study_stats_test.dart: validateMinutes — 입력 규칙(1~240) 경계값 1과 240은 통과하고 0과 241은 막는다                                                                        
+00:02 +15: /workspace/gwaje/week10/test/unit/study_stats_test.dart: validateMinutes — 입력 규칙(1~240) 경계값 1과 240은 통과하고 0과 241은 막는다                                                                        
+00:02 +15: /workspace/gwaje/week10/test/unit/study_stats_test.dart: validateMinutes — 입력 규칙(1~240) 앞뒤 공백이 있는 숫자는 통과한다                                                                                  
+00:02 +16: /workspace/gwaje/week10/test/unit/study_stats_test.dart: validateMinutes — 입력 규칙(1~240) 앞뒤 공백이 있는 숫자는 통과한다                                                                                  
+00:02 +16: /workspace/gwaje/week10/test/unit/study_stats_test.dart: minutesByWeekday — 주간 막대 요일 7칸을 모두 만들고 요일별로 더한다                                                                                    
+00:02 +17: /workspace/gwaje/week10/test/unit/study_stats_test.dart: minutesByWeekday — 주간 막대 요일 7칸을 모두 만들고 요일별로 더한다                                                                                    
+00:02 +17: /workspace/gwaje/week10/test/unit/study_stats_test.dart: minutesByWeekday — 주간 막대 현재 한계: 요일만 보므로 지난주 같은 요일 기록도 함께 더해진다                                                                      
+00:02 +18: /workspace/gwaje/week10/test/unit/study_stats_test.dart: minutesByWeekday — 주간 막대 현재 한계: 요일만 보므로 지난주 같은 요일 기록도 함께 더해진다                                                                      
+00:02 +18: loading /workspace/gwaje/week10/test/golden_test.dart                                                                                                                                       
+00:03 +18: loading /workspace/gwaje/week10/test/golden_test.dart                                                                                                                                       
+00:03 +18: /workspace/gwaje/week10/test/golden_test.dart: AC1·AC2·AC3: 오늘 화면 → 추가 → 입력 오류                                                                                                              
+00:04 +18: /workspace/gwaje/week10/test/golden_test.dart: AC1·AC2·AC3: 오늘 화면 → 추가 → 입력 오류                                                                                                              
+00:04 +19: /workspace/gwaje/week10/test/golden_test.dart: AC1·AC2·AC3: 오늘 화면 → 추가 → 입력 오류                                                                                                              
+00:04 +19: /workspace/gwaje/week10/test/golden_test.dart: AC4: 과목 필터 화면                                                                                                                                
+00:05 +19: /workspace/gwaje/week10/test/golden_test.dart: AC4: 과목 필터 화면                                                                                                                                
+00:05 +20: /workspace/gwaje/week10/test/golden_test.dart: AC4: 과목 필터 화면                                                                                                                                
+00:05 +20: /workspace/gwaje/week10/test/golden_test.dart: AC5·AC6: 타이머 측정 → 기록                                                                                                                         
+00:05 +21: /workspace/gwaje/week10/test/golden_test.dart: AC5·AC6: 타이머 측정 → 기록                                                                                                                         
+00:05 +21: /workspace/gwaje/week10/test/golden_test.dart: AC7: 기록이 없는 날의 빈 상태를 캡처한다                                                                                                                    
+00:05 +22: /workspace/gwaje/week10/test/golden_test.dart: AC7: 기록이 없는 날의 빈 상태를 캡처한다                                                                                                                    
+00:05 +22: loading /workspace/gwaje/week10/test/widget_test.dart                                                                                                                                       
+00:06 +22: loading /workspace/gwaje/week10/test/widget_test.dart                                                                                                                                       
+00:06 +22: /workspace/gwaje/week10/test/widget_test.dart: AC1: 첫 화면에 오늘 합계·달성률·기록이 보인다                                                                                                                 
+00:06 +23: /workspace/gwaje/week10/test/widget_test.dart: AC1: 첫 화면에 오늘 합계·달성률·기록이 보인다                                                                                                                 
+00:06 +23: /workspace/gwaje/week10/test/widget_test.dart: AC2: 분을 추가하면 합계·달성률·남은 시간이 함께 바뀐다                                                                                                            
+00:07 +23: /workspace/gwaje/week10/test/widget_test.dart: AC2: 분을 추가하면 합계·달성률·남은 시간이 함께 바뀐다                                                                                                            
+00:07 +24: /workspace/gwaje/week10/test/widget_test.dart: AC2: 분을 추가하면 합계·달성률·남은 시간이 함께 바뀐다                                                                                                            
+00:07 +24: /workspace/gwaje/week10/test/widget_test.dart: AC3: 빈 값·범위 밖 입력은 저장되지 않고 안내가 보인다                                                                                                            
+00:07 +25: /workspace/gwaje/week10/test/widget_test.dart: AC3: 빈 값·범위 밖 입력은 저장되지 않고 안내가 보인다                                                                                                            
+00:07 +25: /workspace/gwaje/week10/test/widget_test.dart: AC4: 과목 필터가 목록만 좁히고 합계는 그대로 둔다                                                                                                               
+00:07 +26: /workspace/gwaje/week10/test/widget_test.dart: AC4: 과목 필터가 목록만 좁히고 합계는 그대로 둔다                                                                                                               
+00:07 +26: /workspace/gwaje/week10/test/widget_test.dart: AC5: 타이머 기록이 오늘 합계에 더해진다                                                                                                                     
+00:08 +26: /workspace/gwaje/week10/test/widget_test.dart: AC5: 타이머 기록이 오늘 합계에 더해진다                                                                                                                     
+00:08 +27: /workspace/gwaje/week10/test/widget_test.dart: AC5: 타이머 기록이 오늘 합계에 더해진다                                                                                                                     
+00:08 +27: /workspace/gwaje/week10/test/widget_test.dart: AC6: 1분 미만은 기록되지 않고 안내만 보인다                                                                                                                  
+00:08 +28: /workspace/gwaje/week10/test/widget_test.dart: AC6: 1분 미만은 기록되지 않고 안내만 보인다                                                                                                                  
+00:08 +28: /workspace/gwaje/week10/test/widget_test.dart: AC7: 기록이 없는 날은 빈 상태를 보여 준다                                                                                                                   
+00:08 +29: /workspace/gwaje/week10/test/widget_test.dart: AC7: 기록이 없는 날은 빈 상태를 보여 준다                                                                                                                   
+00:08 +29: /workspace/gwaje/week10/test/widget_test.dart: AC8: 주간 막대에 이번 주 합계와 요일별 값이 보인다                                                                                                              
+00:08 +30: /workspace/gwaje/week10/test/widget_test.dart: AC8: 주간 막대에 이번 주 합계와 요일별 값이 보인다                                                                                                              
+00:08 +30: All tests passed!                                                                                                                                                                           
+test_all exit=0

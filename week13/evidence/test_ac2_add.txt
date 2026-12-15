@@ -1,0 +1,9 @@
+
+00:00 +0: loading /workspace/gwaje/week10/test/widget_test.dart                                                                                                                                        
+00:01 +0: loading /workspace/gwaje/week10/test/widget_test.dart                                                                                                                                        
+00:02 +0: loading /workspace/gwaje/week10/test/widget_test.dart                                                                                                                                        
+00:02 +0: AC2: 분을 추가하면 합계·달성률·남은 시간이 함께 바뀐다                                                                                                                                                            
+00:03 +0: AC2: 분을 추가하면 합계·달성률·남은 시간이 함께 바뀐다                                                                                                                                                            
+00:03 +1: AC2: 분을 추가하면 합계·달성률·남은 시간이 함께 바뀐다                                                                                                                                                            
+00:03 +1: All tests passed!                                                                                                                                                                            
+test_ac2_add exit=0

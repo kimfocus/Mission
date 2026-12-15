@@ -26,7 +26,7 @@ lib/
   theme/focus_style.dart       색·글자 규칙, ThemeData
   models/study_session.dart    세션 한 건(과목·분·메모·시작 시각)
   models/subjects.dart         고정 과목 4개(id·이름·아이콘·색)
-  models/study_stats.dart      ★순수 계산 함수(Flutter import 없음)
+  models/study_stats.dart      ★순수 계산 함수(Flutter import 없음) — 단위 테스트 대상
   screens/today_screen.dart    오늘 화면(세션 목록·필터 소유, 오늘/주간 집계)
   screens/timer_screen.dart    집중 타이머(경과 초·시작/일시정지)
   widgets/summary_card.dart    오늘 요약 카드(값을 받아 표시만)
@@ -51,15 +51,16 @@ lib/
 | AC7 | 기록이 없는 날 → `0분`·`0%`·`남은 2시간`·빈 상태 안내 | 같음 | **통과** | [`evidence/ac7_empty.png`](evidence/ac7_empty.png) |
 | AC8 | 주간 막대에 `이번 주 3시간`과 요일 7칸 | 같음 | **통과** | [`evidence/ac1_today.png`](evidence/ac1_today.png), `test.txt` |
 
-> 위 "통과"는 **위젯 테스트**(`flutter test`, 12건 = 동작 8 + 캡처 4)가 읽은 값이다. **에뮬레이터·실기기에서 손으로 눌러 본 결과는 미실행**이다(아래 6장).
+> 위 "통과"는 **자동 테스트**(`flutter test` 전체 30건 = 단위 18 + 위젯 8 + 캡처 4)가 읽은 값이다. **에뮬레이터·실기기에서 손으로 눌러 본 결과는 미실행**이다(아래 6장).
 
 ## 4. 검증 결과 (분석·검사·직접 실행 구분)
 
 | 종류 | 명령 | 결과 | 종료 코드 | 원문 |
 |---|---|---|---|---|
 | 정적 분석 | `flutter analyze` | `No issues found!` | 0 | [`evidence/analyze.txt`](evidence/analyze.txt) |
-| 자동 검사(행동) | `flutter test --concurrency=1` | **12개 통과**, 실패 0 | 0 | [`evidence/test.txt`](evidence/test.txt) |
-| 형식 검사 | `dart format lib test` | 13개 파일, 변경 0 | 0 | [`evidence/format.txt`](evidence/format.txt) |
+| 자동 검사(전체) | `flutter test --concurrency=1` | **30개 통과**(단위 18 + 위젯 8 + 캡처 4), 실패 0 | 0 | [`evidence/test_all.txt`](evidence/test_all.txt) |
+| 자동 검사(단위) | `flutter test --concurrency=1 test/unit/study_stats_test.dart` | **18개 통과** | 0 | [`evidence/test_unit.txt`](evidence/test_unit.txt) |
+| 형식 검사 | `dart format lib test` | 14개 파일, 변경 0 | 0 | [`evidence/format.txt`](evidence/format.txt) |
 | 화면 캡처 | `flutter test --update-goldens test/golden_test.dart` | 7장 생성 | 0 | [`evidence/golden-update.txt`](evidence/golden-update.txt) |
 | 직접 실행(기기/브라우저) | `flutter run` | **미실행** | — | — |
 
@@ -67,7 +68,8 @@ lib/
 
 - 10주차 구현: `ed7dfa4` — `feat: implement FocusLog today screen and focus timer (week10)`
 - 10주차 문서: `8490d6d` — `docs: add week10 PRD, first-screen plan and verification record`
-- 12주차 반영(주간 요약·빈 상태): `feat: add weekly summary and empty state check (week12)` — [`../week12/status.md`](../week12/status.md)
+- 12주차 반영(주간 요약·빈 상태): `b11cf68` — `feat: add weekly summary and empty state check (week12)` — [`../week12/status.md`](../week12/status.md)
+- 13주차 반영(단위 테스트): `test: add study_stats unit tests with AAA (week13)` — [`../week13/application.md`](../week13/application.md)
 - 새 패키지 없음: dependencies는 `flutter` + `cupertino_icons`만. 저장·상태관리·타이머 패키지를 추가하지 않았다(`dart:async`의 `Timer`만 사용).
 
 ## 6. 미완료 · 미실행 · 다음 작업
@@ -85,7 +87,8 @@ lib/
 ```bash
 cd week10
 flutter pub get
-flutter test --concurrency=1                              # 12건
+flutter test --concurrency=1                              # 30건
+flutter test --concurrency=1 test/unit/study_stats_test.dart   # 단위 18건
 flutter test --update-goldens test/golden_test.dart       # evidence/*.png 재생성
 flutter analyze
 flutter run                                               # 기기·에뮬레이터가 있는 PC에서

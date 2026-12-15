@@ -1,0 +1,43 @@
+
+00:00 +0: loading /workspace/gwaje/week10/test/unit/study_stats_test.dart                                                                                                                              
+00:01 +0: loading /workspace/gwaje/week10/test/unit/study_stats_test.dart                                                                                                                              
+00:02 +0: loading /workspace/gwaje/week10/test/unit/study_stats_test.dart                                                                                                                              
+00:03 +0: loading /workspace/gwaje/week10/test/unit/study_stats_test.dart                                                                                                                              
+00:03 +0: totalMinutes — 합계 세션이 없으면 0분이다                                                                                                                                                               
+00:03 +1: totalMinutes — 합계 세션이 없으면 0분이다                                                                                                                                                               
+00:03 +1: totalMinutes — 합계 세 개의 분을 모두 더한다                                                                                                                                                             
+00:03 +2: totalMinutes — 합계 세 개의 분을 모두 더한다                                                                                                                                                             
+00:03 +2: sessionsOn · totalMinutesOn — 오늘만 세기 같은 날짜의 세션만 고른다                                                                                                                                          
+00:03 +3: sessionsOn · totalMinutesOn — 오늘만 세기 같은 날짜의 세션만 고른다                                                                                                                                          
+00:03 +3: sessionsOn · totalMinutesOn — 오늘만 세기 다른 날 세션은 오늘 합계에 들어가지 않는다                                                                                                                                
+00:03 +4: sessionsOn · totalMinutesOn — 오늘만 세기 다른 날 세션은 오늘 합계에 들어가지 않는다                                                                                                                                
+00:03 +4: sessionsOfSubject · minutesBySubject — 과목 구분 null이면 전체, 과목 id면 그 과목만 고른다                                                                                                                     
+00:03 +5: sessionsOfSubject · minutesBySubject — 과목 구분 null이면 전체, 과목 id면 그 과목만 고른다                                                                                                                     
+00:03 +5: sessionsOfSubject · minutesBySubject — 과목 구분 과목별 합계를 세션에 있는 과목만 담아 돌려준다                                                                                                                      
+00:03 +6: sessionsOfSubject · minutesBySubject — 과목 구분 과목별 합계를 세션에 있는 과목만 담아 돌려준다                                                                                                                      
+00:03 +6: remainingMinutes — 남은 시간 목표에서 한 만큼을 뺀다                                                                                                                                                       
+00:03 +7: remainingMinutes — 남은 시간 목표에서 한 만큼을 뺀다                                                                                                                                                       
+00:03 +7: remainingMinutes — 남은 시간 목표를 채우면 0분이고, 넘겨도 음수를 돌려주지 않는다                                                                                                                                      
+00:03 +8: remainingMinutes — 남은 시간 목표를 채우면 0분이고, 넘겨도 음수를 돌려주지 않는다                                                                                                                                      
+00:03 +8: achievementRatio · achievementPercent — 달성률 75/120은 0.625, 화면 표시는 63%다                                                                                                                       
+00:03 +9: achievementRatio · achievementPercent — 달성률 75/120은 0.625, 화면 표시는 63%다                                                                                                                       
+00:03 +9: achievementRatio · achievementPercent — 달성률 초과 달성은 1.0(100%)로 자른다                                                                                                                            
+00:03 +10: achievementRatio · achievementPercent — 달성률 초과 달성은 1.0(100%)로 자른다                                                                                                                           
+00:03 +10: achievementRatio · achievementPercent — 달성률 목표가 0 이하이거나 기록이 없으면 0이다                                                                                                                         
+00:03 +11: achievementRatio · achievementPercent — 달성률 목표가 0 이하이거나 기록이 없으면 0이다                                                                                                                         
+00:03 +11: formatMinutes — 표시 문구 60분 미만은 분, 60분 이상은 시간으로 나눈다                                                                                                                                           
+00:03 +12: formatMinutes — 표시 문구 60분 미만은 분, 60분 이상은 시간으로 나눈다                                                                                                                                           
+00:03 +12: validateMinutes — 입력 규칙(1~240) 빈 값과 공백은 안내 문구를 돌려준다                                                                                                                                         
+00:03 +13: validateMinutes — 입력 규칙(1~240) 빈 값과 공백은 안내 문구를 돌려준다                                                                                                                                         
+00:03 +13: validateMinutes — 입력 규칙(1~240) 숫자가 아니면 숫자 안내를 돌려준다                                                                                                                                          
+00:03 +14: validateMinutes — 입력 규칙(1~240) 숫자가 아니면 숫자 안내를 돌려준다                                                                                                                                          
+00:03 +14: validateMinutes — 입력 규칙(1~240) 경계값 1과 240은 통과하고 0과 241은 막는다                                                                                                                                 
+00:03 +15: validateMinutes — 입력 규칙(1~240) 경계값 1과 240은 통과하고 0과 241은 막는다                                                                                                                                 
+00:03 +15: validateMinutes — 입력 규칙(1~240) 앞뒤 공백이 있는 숫자는 통과한다                                                                                                                                           
+00:03 +16: validateMinutes — 입력 규칙(1~240) 앞뒤 공백이 있는 숫자는 통과한다                                                                                                                                           
+00:03 +16: minutesByWeekday — 주간 막대 요일 7칸을 모두 만들고 요일별로 더한다                                                                                                                                             
+00:03 +17: minutesByWeekday — 주간 막대 요일 7칸을 모두 만들고 요일별로 더한다                                                                                                                                             
+00:03 +17: minutesByWeekday — 주간 막대 현재 한계: 요일만 보므로 지난주 같은 요일 기록도 함께 더해진다                                                                                                                               
+00:03 +18: minutesByWeekday — 주간 막대 현재 한계: 요일만 보므로 지난주 같은 요일 기록도 함께 더해진다                                                                                                                               
+00:03 +18: All tests passed!                                                                                                                                                                           
+test_unit exit=0

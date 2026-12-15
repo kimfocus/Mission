@@ -1,6 +1,6 @@
 # IMPLEMENTATION — 집중로그 구현 현황
 
-- 최종 갱신: 2026-12-15 (12주차) · 작성: 김문영 (2023136045)
+- 최종 갱신: 2026-12-15 (13주차) · 작성: 김문영 (2023136045)
 - 기준 문서: [`docs/PRD.md`](docs/PRD.md) (요구 R1~R10, AC1~AC8)
 - 상태 값: `미구현` / `구현·미검증` / `확인 완료` / `실패` / `미실행`
 - 검사 환경: Flutter 3.24.5 / Dart 3.5.4 · Linux x86_64 컨테이너 · **기기·에뮬레이터 없음**
@@ -37,9 +37,10 @@
 
 | 명령 | 결과 | 종료 코드 | 로그 |
 |---|---|---|---|
-| `dart format lib test` | 13개 파일, 변경 0 | 0 | `evidence/format.txt` |
+| `dart format lib test` | 14개 파일, 변경 0 | 0 | `evidence/format.txt` |
 | `flutter analyze` | `No issues found!` | 0 | `evidence/analyze.txt` |
-| `flutter test --concurrency=1` | **12건 통과**(동작 8 + 캡처 4) | 0 | `evidence/test.txt` |
+| `flutter test --concurrency=1` | **30건 통과**(단위 18 + 위젯 8 + 캡처 4) | 0 | `evidence/test_all.txt` |
+| `flutter test --concurrency=1 test/unit/study_stats_test.dart` | **18건 통과** | 0 | `evidence/test_unit.txt` |
 | `flutter test --update-goldens test/golden_test.dart` | 캡처 7장 생성 | 0 | `evidence/golden-update.txt` |
 | `flutter run` (기기·에뮬레이터) | **미실행** — Android SDK·디스플레이·Chrome 없음 | — | — |
 
@@ -52,6 +53,7 @@
 | `lib/widgets/weekly_bars.dart` | 신규 — 요일별 막대 카드 | R6(보류 → 포함) |
 | `lib/main.dart` | `initialSessions`·`now` 통로 추가 | 날짜·시작 상태를 고정해 테스트·캡처가 흔들리지 않게 |
 | `test/` | AC7·AC8 테스트 추가, 키 기반 단언으로 전환, `now` 고정 | 같은 문자열이 두 곳에 나와 텍스트 세기가 깨졌기 때문 |
+| `test/unit/study_stats_test.dart` | 신규 18건(13주차) — 순수 함수 규칙을 AAA 주석으로 고정 | 13주차 과제(테스트 범위·AAA 적용) |
 | `AGENTS.md`, `.agents/skills/prd-check/SKILL.md` | 신규 — 정책·스킬 | 12주차 과제(정책과 스킬) |
 
 ## 5. 남은 문제 · 다음 작업

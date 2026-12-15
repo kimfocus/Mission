@@ -12,7 +12,9 @@
 | `ac6_after_save.png` | 기록하고 닫은 뒤 — `1시간 17분` · `64%` · 기록 4건 | AC5 |
 | `ac7_empty.png` | 기록이 없는 날 — `0분` · `0%` · `남은 2시간` · 빈 상태 안내 | AC7 |
 | `analyze.txt` (+`-exit.txt`) | `flutter analyze` 원문 / 종료 코드 0 | 정적 분석 |
-| `test.txt` (+`-exit.txt`) | `flutter test` 원문(**12건 통과**) / 종료 코드 0 | AC 근거 |
+| `test_all.txt` (+`-exit.txt`) | `flutter test` 전체 원문(**30건 통과**) / 종료 코드 0 | AC 근거 |
+| `test_unit.txt` (+`-exit.txt`) | 단위 테스트만 실행(**18건 통과**) / 종료 코드 0 | 순수 함수 규칙 |
+| `test_ac2_add.txt` (+`-exit.txt`) | 사례 지정 실행(AC2 1건) / 종료 코드 0 | 13주차 적용 사례 |
 | `golden-update.txt` (+`-exit.txt`) | 캡처 생성 로그 / 종료 코드 0 | 캡처 절차 |
 | `format.txt` (+`-exit.txt`) | `dart format lib test` / 종료 코드 0 | 형식 검사 |
 | `pub-get.txt` (+`-exit.txt`) | `flutter pub get` / 종료 코드 0 | 재현 절차 |

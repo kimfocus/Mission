@@ -1,0 +1,2 @@
+Formatted 14 files (0 changed) in 0.38 seconds.
+format exit=0
