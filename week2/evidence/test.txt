@@ -1,0 +1,12 @@
+
+00:00 +0: loading /workspace/gwaje/week2/test/widget_test.dart                                                                                                                                         
+00:01 +0: loading /workspace/gwaje/week2/test/widget_test.dart                                                                                                                                         
+00:02 +0: loading /workspace/gwaje/week2/test/widget_test.dart                                                                                                                                         
+00:02 +0: /workspace/gwaje/week2/test/widget_test.dart: 앱 제목과 첫 화면 문구가 보인다                                                                                                                             
+00:02 +1: /workspace/gwaje/week2/test/widget_test.dart: 앱 제목과 첫 화면 문구가 보인다                                                                                                                             
+00:02 +1: loading /workspace/gwaje/week2/test/first_run_test.dart                                                                                                                                      
+00:03 +1: loading /workspace/gwaje/week2/test/first_run_test.dart                                                                                                                                      
+00:03 +1: /workspace/gwaje/week2/test/first_run_test.dart: 첫 실행 화면을 캡처한다                                                                                                                               
+00:03 +2: /workspace/gwaje/week2/test/first_run_test.dart: 첫 실행 화면을 캡처한다                                                                                                                               
+00:03 +2: All tests passed!                                                                                                                                                                            
+test exit=0
