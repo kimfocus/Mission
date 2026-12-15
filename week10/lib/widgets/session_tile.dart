@@ -21,7 +21,8 @@ class SessionTile extends StatelessWidget {
             Container(
               width: 10,
               height: 10,
-              decoration: BoxDecoration(color: subject.color, shape: BoxShape.circle),
+              decoration:
+                  BoxDecoration(color: subject.color, shape: BoxShape.circle),
             ),
             const SizedBox(width: 10),
             Expanded(

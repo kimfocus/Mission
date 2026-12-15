@@ -37,7 +37,8 @@ List<StudySession> sessionsOfSubject(
 Map<String, int> minutesBySubject(Iterable<StudySession> sessions) {
   final result = <String, int>{};
   for (final session in sessions) {
-    result[session.subjectId] = (result[session.subjectId] ?? 0) + session.minutes;
+    result[session.subjectId] =
+        (result[session.subjectId] ?? 0) + session.minutes;
   }
   return result;
 }
@@ -86,7 +87,9 @@ int totalMinutesOn(List<StudySession> sessions, DateTime today) {
   var sum = 0;
   for (final session in sessions) {
     final at = session.startedAt;
-    if (at.year == today.year && at.month == today.month && at.day == today.day) {
+    if (at.year == today.year &&
+        at.month == today.month &&
+        at.day == today.day) {
       sum += session.minutes;
     }
   }

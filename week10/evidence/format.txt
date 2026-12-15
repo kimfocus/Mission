@@ -1,0 +1,4 @@
+Formatted lib/models/study_stats.dart
+Formatted lib/widgets/session_tile.dart
+Formatted 12 files (2 changed) in 0.37 seconds.
+format exit=0
