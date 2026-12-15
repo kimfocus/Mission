@@ -82,6 +82,18 @@ Map<int, int> minutesByWeekday(Iterable<StudySession> sessions) {
   return result;
 }
 
+/// `day`와 같은 연·월·일의 세션만 고른다.
+List<StudySession> sessionsOn(List<StudySession> sessions, DateTime day) {
+  return List<StudySession>.unmodifiable(
+    sessions.where(
+      (session) =>
+          session.startedAt.year == day.year &&
+          session.startedAt.month == day.month &&
+          session.startedAt.day == day.day,
+    ),
+  );
+}
+
 /// 오늘 하루의 분 합계. `today`와 같은 연·월·일의 세션만 센다.
 int totalMinutesOn(List<StudySession> sessions, DateTime today) {
   var sum = 0;

@@ -6,6 +6,7 @@ import '../models/subjects.dart';
 import '../theme/focus_style.dart';
 import '../widgets/session_tile.dart';
 import '../widgets/summary_card.dart';
+import '../widgets/weekly_bars.dart';
 import 'timer_screen.dart';
 
 /// 오늘 화면. 이 앱의 첫 화면이자 유일한 상태 소유자다.
@@ -13,50 +14,81 @@ import 'timer_screen.dart';
 /// 소유하는 원본 상태: 오늘의 세션 목록, 현재 과목 필터.
 /// 계산값(총 시간·달성률·남은 시간)은 `study_stats.dart`의 순수 함수로 매번 다시 구한다.
 class TodayScreen extends StatefulWidget {
-  const TodayScreen({super.key, this.initialSessions});
+  const TodayScreen({super.key, this.initialSessions, this.now});
 
   /// 테스트에서 시작 상태를 고정할 때만 넘긴다. 앱에서는 비워 두고 예시 기록을 쓴다.
   final List<StudySession>? initialSessions;
+
+  /// 테스트에서 '오늘'을 고정할 때만 넘긴다. 앱에서는 비워 두고 실제 현재 시각을 쓴다.
+  final DateTime? now;
 
   @override
   State<TodayScreen> createState() => _TodayScreenState();
 }
 
 class _TodayScreenState extends State<TodayScreen> {
+  late final DateTime _now = widget.now ?? DateTime.now();
+
   late final List<StudySession> _sessions =
-      List<StudySession>.of(widget.initialSessions ?? _exampleSessions());
+      List<StudySession>.of(widget.initialSessions ?? _exampleSessions(_now));
 
   /// null이면 '전체'.
   String? _filterSubjectId;
 
-  static List<StudySession> _exampleSessions() {
-    final now = DateTime.now();
-    DateTime at(int hour, int minute) =>
-        DateTime(now.year, now.month, now.day, hour, minute);
+  /// 예시 기록: 오늘 3건(75분) + 지난 이틀 3건. 주간 막대가 비어 보이지 않게 한다.
+  static List<StudySession> _exampleSessions(DateTime now) {
+    DateTime at(int daysAgo, int hour, int minute) => DateTime(
+          now.year,
+          now.month,
+          now.day - daysAgo,
+          hour,
+          minute,
+        );
     return [
       StudySession(
         subjectId: 'data-structure',
         minutes: 45,
         memo: '해시 테이블 정리',
-        startedAt: at(9, 20),
+        startedAt: at(0, 9, 20),
       ),
       StudySession(
         subjectId: 'algorithm',
         minutes: 20,
         memo: '정렬 문제 2개',
-        startedAt: at(11, 5),
+        startedAt: at(0, 11, 5),
       ),
       StudySession(
         subjectId: 'english',
         minutes: 10,
         memo: '기사 한 편 읽기',
-        startedAt: at(13, 30),
+        startedAt: at(0, 13, 30),
+      ),
+      StudySession(
+        subjectId: 'data-structure',
+        minutes: 60,
+        memo: '연결 리스트 복습',
+        startedAt: at(1, 20, 10),
+      ),
+      StudySession(
+        subjectId: 'english',
+        minutes: 15,
+        memo: '단어 50개',
+        startedAt: at(1, 21, 0),
+      ),
+      StudySession(
+        subjectId: 'flutter',
+        minutes: 30,
+        memo: '위젯 조합 연습',
+        startedAt: at(2, 15, 0),
       ),
     ];
   }
 
+  /// 오늘 화면의 목록·요약은 **오늘 세션만** 다룬다(PRD R1·R2).
+  List<StudySession> get _todaySessions => sessionsOn(_sessions, _now);
+
   List<StudySession> get _visibleSessions =>
-      sessionsOfSubject(_sessions, _filterSubjectId);
+      sessionsOfSubject(_todaySessions, _filterSubjectId);
 
   void _addSession(StudySession session) {
     setState(() {
@@ -107,9 +139,13 @@ class _TodayScreenState extends State<TodayScreen> {
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 4, 16, 10),
             child: SummaryCard(
-              sessions: _sessions,
+              sessions: _todaySessions,
               goalMinutes: kDailyGoalMinutes,
             ),
+          ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 10),
+            child: WeeklyBars(sessions: _sessions, today: _now),
           ),
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 16),
@@ -137,13 +173,17 @@ class _TodayScreenState extends State<TodayScreen> {
           const SizedBox(height: 6),
           Expanded(
             child: visible.isEmpty
-                ? const Center(
+                ? Center(
                     child: Text(
-                      '이 과목의 기록이 없습니다.',
-                      style: TextStyle(fontSize: 13, color: kMuted),
+                      _todaySessions.isEmpty
+                          ? '오늘 기록이 없습니다. 타이머를 시작하거나 기록을 추가하세요.'
+                          : '이 과목의 기록이 없습니다.',
+                      textAlign: TextAlign.center,
+                      style: const TextStyle(fontSize: 13, color: kMuted),
                     ),
                   )
                 : ListView.separated(
+                    key: const Key('session-list'),
                     padding: const EdgeInsets.fromLTRB(16, 6, 16, 16),
                     itemCount: visible.length,
                     separatorBuilder: (_, __) => const SizedBox(height: 8),

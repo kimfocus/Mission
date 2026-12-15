@@ -6,6 +6,9 @@
 //   ac4_filter.png       '자료구조' 필터를 고른 화면 — 목록 1건, 합계는 그대로
 //   ac5_timer.png        타이머 화면 — 알고리즘 02:30 측정 중
 //   ac6_after_save.png   기록하고 닫은 뒤 오늘 화면 — 1시간 17분 · 64% · 기록 4건
+//   ac7_empty.png        기록이 없는 날의 빈 상태 — 0분 · 0% · 안내 문구
+//
+// '오늘'은 2026-12-15(화)로 고정해 날짜가 바뀌어도 캡처가 흔들리지 않게 한다.
 //
 // 타이머가 1초마다 화면을 다시 그리므로 pumpAndSettle 대신 pump를 쓴다(멈추지 않는다).
 // 이 캡처는 "위젯 테스트 렌더링 캡처"다. 에뮬레이터·실기기 화면 캡처가 아니다.
@@ -17,8 +20,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:focuslog/main.dart';
+import 'package:focuslog/models/study_session.dart';
 
 import 'support/test_fonts.dart';
+
+final DateTime _today = DateTime(2026, 12, 15, 10, 0);
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -31,7 +37,7 @@ void main() {
     tester.view.devicePixelRatio = 3.0;
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);
-    await tester.pumpWidget(const FocusLogApp());
+    await tester.pumpWidget(FocusLogApp(now: _today));
     await tester.pumpAndSettle();
   }
 
@@ -47,8 +53,8 @@ void main() {
     await pumpApp(tester);
 
     // AC1
-    expect(find.text('1시간 15분'), findsOneWidget);
-    expect(find.text('63%'), findsOneWidget);
+    expect(tester.widget<Text>(find.byKey(const Key('total'))).data, '1시간 15분');
+    expect(tester.widget<Text>(find.byKey(const Key('percent'))).data, '63%');
     await capture(tester, 'ac1_today');
 
     // AC2: 45분 추가
@@ -58,8 +64,8 @@ void main() {
     await tester.enterText(find.byKey(const Key('memo-field')), '기출 3장 풀기');
     await tester.tap(find.byKey(const Key('add-confirm')));
     await tester.pumpAndSettle();
-    expect(find.text('2시간'), findsOneWidget);
-    expect(find.text('100%'), findsOneWidget);
+    expect(tester.widget<Text>(find.byKey(const Key('total'))).data, '2시간');
+    expect(tester.widget<Text>(find.byKey(const Key('percent'))).data, '100%');
     await capture(tester, 'ac2_added');
 
     // AC3: 빈 값 오류
@@ -77,7 +83,8 @@ void main() {
     await tester.tap(find.byKey(const Key('chip-data-structure')));
     await tester.pumpAndSettle();
 
-    expect(find.text('1시간 15분'), findsOneWidget); // 합계는 오늘 전체 그대로
+    // 합계는 오늘 전체 그대로
+    expect(tester.widget<Text>(find.byKey(const Key('total'))).data, '1시간 15분');
     await capture(tester, 'ac4_filter');
   });
 
@@ -98,8 +105,24 @@ void main() {
     await tester.tap(find.byKey(const Key('timer-finish')));
     await tester.pumpAndSettle();
 
-    expect(find.text('1시간 17분'), findsOneWidget);
-    expect(find.text('64%'), findsOneWidget);
+    expect(tester.widget<Text>(find.byKey(const Key('total'))).data, '1시간 17분');
+    expect(tester.widget<Text>(find.byKey(const Key('percent'))).data, '64%');
     await capture(tester, 'ac6_after_save');
+  });
+
+  testWidgets('AC7: 기록이 없는 날의 빈 상태를 캡처한다', (tester) async {
+    await loadNotoSansKr();
+    await loadMaterialIcons();
+    tester.view.physicalSize = const Size(1080, 2001);
+    tester.view.devicePixelRatio = 3.0;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    await tester.pumpWidget(
+      FocusLogApp(initialSessions: const <StudySession>[], now: _today),
+    );
+    await tester.pumpAndSettle();
+
+    expect(tester.widget<Text>(find.byKey(const Key('total'))).data, '0분');
+    await capture(tester, 'ac7_empty');
   });
 }
