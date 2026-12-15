@@ -1,0 +1,4 @@
+main: main
+worker: chapter9-worker
+sum: 5050
+optional-isolate exit=0
