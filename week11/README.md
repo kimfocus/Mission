@@ -1,7 +1,7 @@
 # 📝 Week 11 — 개인 프로젝트 개발 기록과 중간발표 준비
 
 - **제출자:** 김문영 (2023136045) · [@kimfocus](https://github.com/kimfocus)
-- **저장소:** https://github.com/kimfocus/gwaje (`week11/`)
+- **저장소:** https://github.com/kimfocus/Mission (`week11/`)
 - **앱:** 집중로그 (FocusLog) · 대상 코드 [`../week10/`](../week10/)
 - **확인 환경:** Flutter 3.24.5 / Dart 3.5.4 · Linux x86_64 컨테이너 · 2026-12-15 (KST)
 

@@ -72,7 +72,7 @@
 
 ## 6. 저장소 · 커밋
 
-- 저장소: https://github.com/kimfocus/gwaje
+- 저장소: https://github.com/kimfocus/Mission
 - 이번 개발 기록의 대상 커밋: `ed7dfa4` — `feat: implement FocusLog today screen and focus timer (week10)`
 - 문서 커밋: `8490d6d` — `docs: add week10 PRD, first-screen plan and verification record`
 

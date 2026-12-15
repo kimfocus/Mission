@@ -1,7 +1,7 @@
 # 📝 Week 04 — 위젯을 조합한 모바일 화면
 
 - **제출자:** 김문영 (2023136045) · [@kimfocus](https://github.com/kimfocus)
-- **저장소:** https://github.com/kimfocus/gwaje (`week4/`)
+- **저장소:** https://github.com/kimfocus/Mission (`week4/`)
 - **프로젝트:** `week04_widget_lab` — 「오늘의 스터디 보드」 화면 1개
 - **확인 환경:** Flutter 3.24.5 / Dart 3.5.4 · Linux x86_64 컨테이너 · 2026-12-15 (KST)
 
@@ -62,7 +62,7 @@
 | `flutter pub get` | `Got dependencies!` | 0 | [`evidence/pub-get.txt`](evidence/pub-get.txt) |
 | `flutter analyze` | `No issues found!` — 경고·오류 0 | 0 | [`evidence/analyze.txt`](evidence/analyze.txt) · [`evidence/analyze-exit.txt`](evidence/analyze-exit.txt) |
 | `flutter test --concurrency=1` | **6개 통과**(동작 3 + 캡처 3), 실패 0 | 0 | [`evidence/test.txt`](evidence/test.txt) · [`evidence/test-exit.txt`](evidence/test-exit.txt) |
-| **Git commit** | `519b9bc` — `feat: compose week4 mobile screen with layout and action widgets` | — | [저장소 `week4/`](https://github.com/kimfocus/gwaje/tree/main/week4) |
+| **Git commit** | `519b9bc` — `feat: compose week4 mobile screen with layout and action widgets` | — | [저장소 `week4/`](https://github.com/kimfocus/Mission/tree/main/week4) |
 
 ## 6. 제출 전 검증 체크
 

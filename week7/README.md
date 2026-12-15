@@ -1,7 +1,7 @@
 # 📝 Week 07 — 개인 앱 아이디어 확정과 중간평가 준비
 
 - **제출자:** 김문영 (2023136045) · [@kimfocus](https://github.com/kimfocus)
-- **저장소:** https://github.com/kimfocus/gwaje (`week7/`)
+- **저장소:** https://github.com/kimfocus/Mission (`week7/`)
 - **앱 아이디어:** **집중로그 (FocusLog)** — 과목별 공부 시간 기록 + 오늘 목표 대비 진행률
 - **과제 성격:** 7주차는 **기획 문서** 단계다. 이때는 앱을 구현하지 않았으므로 앱 AC 상태는 모두 `미실행`이다.
 
@@ -13,7 +13,7 @@
 | ② 컨텍스트 묶음 | [`context-pack.md`](context-pack.md) | 다음 작업 하나("타이머로 기록하기")의 5항목 + 자료표·자료 충돌 |
 | ③ 검토와 인계 | [`review-handoff.md`](review-handoff.md) | 검토 방식·지적 9건의 채택/보류/거절·검증 상태·다음 작업자 5줄 |
 | ④ 중간평가 준비표 | [`midterm-plan.md`](midterm-plan.md) | 1~7주차 복습 질문·현재 상태·보완 계획 |
-| ⑤ 저장소·커밋 | https://github.com/kimfocus/gwaje/tree/main/week7 · `7c04019` — `docs: plan personal app MVP and next AI task (week7)` | |
+| ⑤ 저장소·커밋 | https://github.com/kimfocus/Mission/tree/main/week7 · `7c04019` — `docs: plan personal app MVP and next AI task (week7)` | |
 
 ## 2. 한눈에 보는 아이디어
 

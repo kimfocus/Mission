@@ -1,7 +1,7 @@
 # 📝 Week 06 — 로딩·성공·실패가 구분되는 비동기 공지 앱
 
 - **제출자:** 김문영 (2023136045) · [@kimfocus](https://github.com/kimfocus)
-- **저장소:** https://github.com/kimfocus/gwaje (`week6/`)
+- **저장소:** https://github.com/kimfocus/Mission (`week6/`)
 - **프로젝트:** `week6_notice` — 강의 제공 `06주차/실습자료/starter_main.dart`의 구조와 모의 서비스를 유지하고 `loadNotice()`의 TODO 3곳만 완성
 - **확인 환경:** Flutter 3.24.5 / Dart 3.5.4 · Linux x86_64 컨테이너 · 2026-12-15 (KST)
 
@@ -15,7 +15,7 @@
 | 실제 요청 A/B, 사용 모델, 응답 차이, 선택 이유 | [`prompt_comparison.md`](prompt_comparison.md) |
 | 도구 계약, analyze 원문과 종료 코드 | [`tool_contract.md`](tool_contract.md) · `evidence/analyze.txt`(+`-exit.txt`) |
 | 자신의 설명: await 전후 상태, 오류 처리, 결과 검증의 한계 | [`learning.md`](learning.md) |
-| 개인 GitHub 저장소와 제출 commit 링크 | https://github.com/kimfocus/gwaje/tree/main/week6 · 커밋 `6ab35a7` |
+| 개인 GitHub 저장소와 제출 commit 링크 | https://github.com/kimfocus/Mission/tree/main/week6 · 커밋 `6ab35a7` |
 
 ## 2. 수정한 곳 (범위를 지켰는가)
 

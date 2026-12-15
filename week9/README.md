@@ -1,7 +1,7 @@
 # 📝 Week 09 — 주제 확인 결과와 10주차 구현 준비
 
 - **제출자:** 김문영 (2023136045) · [@kimfocus](https://github.com/kimfocus)
-- **저장소:** https://github.com/kimfocus/gwaje (`week9/`)
+- **저장소:** https://github.com/kimfocus/Mission (`week9/`)
 - **주제:** **집중로그 (FocusLog)** — 과목별 공부 시간 기록 + 오늘 목표 대비 진행률
 - **주제 확인 상태:** **검토안 — 교수님 미확인** (아래 1장)
 
@@ -12,7 +12,7 @@
 | ① 최종 주제 정리와 교수님 확인 결과 | [`topic.md`](topic.md) — 상태 표기는 **검토안 / 교수님 미확인** |
 | ② 후보 비교·문제 분석·유사 앱 조사·판단·중간 확인 기록 | [`analysis.md`](analysis.md) |
 | ③ 화면 스케치 | [`topic.md`](topic.md) 6장 (2화면 ASCII 스케치) |
-| ④ 저장소·커밋 | https://github.com/kimfocus/gwaje/tree/main/week9 · `docs: confirm app topic and prepare week10 (week9)` |
+| ④ 저장소·커밋 | https://github.com/kimfocus/Mission/tree/main/week9 · `docs: confirm app topic and prepare week10 (week9)` |
 
 ## 2. 주제 확인 상태 — 솔직한 기록
 
@@ -68,7 +68,7 @@
 
 | 준비 항목 | 상태 |
 |---|---|
-| 개인 저장소·개발환경 사용 가능 여부 | **확인** — 저장소 `kimfocus/gwaje`(public), Flutter 3.24.5 / Dart 3.5.4 동작 |
+| 개인 저장소·개발환경 사용 가능 여부 | **확인** — 저장소 `kimfocus/Mission`(public), Flutter 3.24.5 / Dart 3.5.4 동작 |
 | 첫 화면과 핵심 행동 하나 | **선택** — 오늘 화면의 요약 카드(AC1), 핵심 행동은 "기록 추가/타이머 기록으로 요약 갱신" |
 | 현재 코드 | **없음 — 구현 전** (`week10/` 미생성, 9주차 시점) |
 | 필요한 기술의 미확인 사항 | ① 위젯 테스트에서 150초 가상 시간 진행 ② 한글 폰트를 테스트에 등록해 두부 방지 ③ 캡처를 `evidence/`에 저장하는 경로 규칙 → 10주차 시작 전 작은 예제로 확인 |

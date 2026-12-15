@@ -1,7 +1,7 @@
 # 📝 Week 05 — 상태 기능과 작업 컨텍스트
 
 - **제출자:** 김문영 (2023136045) · [@kimfocus](https://github.com/kimfocus)
-- **저장소:** https://github.com/kimfocus/gwaje (`week5/`)
+- **저장소:** https://github.com/kimfocus/Mission (`week5/`)
 - **프로젝트:** `week05_state_lab` — 강의 제공 `starter_main.dart`의 TODO(AC1)~TODO(AC3) 완성
 - **확인 환경:** Flutter 3.24.5 / Dart 3.5.4 · Linux x86_64 컨테이너 · 2026-12-15 (KST)
 

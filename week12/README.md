@@ -1,7 +1,7 @@
 # 📝 Week 12 — 피드백 반영·정책과 스킬·구현 현황
 
 - **제출자:** 김문영 (2023136045) · [@kimfocus](https://github.com/kimfocus)
-- **저장소:** https://github.com/kimfocus/gwaje (`week12/`, 앱 코드는 `week10/`)
+- **저장소:** https://github.com/kimfocus/Mission (`week12/`, 앱 코드는 `week10/`)
 - **확인 환경:** Flutter 3.24.5 / Dart 3.5.4 · Linux x86_64 컨테이너 · 2026-12-15 (KST)
 
 ## 1. 제출물

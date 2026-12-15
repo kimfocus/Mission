@@ -1,7 +1,7 @@
 # 📝 Week 10 — PRD와 개인 앱 첫 화면 (집중로그)
 
 - **제출자:** 김문영 (2023136045) · [@kimfocus](https://github.com/kimfocus)
-- **저장소:** https://github.com/kimfocus/gwaje (`week10/`)
+- **저장소:** https://github.com/kimfocus/Mission (`week10/`)
 - **앱:** **집중로그 (FocusLog)** — 과목별 공부 시간을 기록하고 오늘 목표 대비 진행률을 한 화면에서 보는 앱
 - **확인 환경:** Flutter 3.24.5 / Dart 3.5.4 · Linux x86_64 컨테이너 · 2026-12-15 (KST)
 

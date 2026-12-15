@@ -1,7 +1,7 @@
 # 📝 Week 02 — 첫 Flutter 실행 증거 묶음
 
 - **제출자:** 김문영 (2023136045) · GitHub [@kimfocus](https://github.com/kimfocus)
-- **저장소:** https://github.com/kimfocus/gwaje (`week2/`)
+- **저장소:** https://github.com/kimfocus/Mission (`week2/`)
 - **과제:** 개발환경 체크리스트 · 첫 앱 실행 · GitHub 첫 commit · 학습기록
 - **프로젝트 이름:** `week2_first_app` (`week2/lib/main.dart`)
 - **확인 환경:** Flutter 3.24.5 (stable) / Dart 3.5.4 · Debian GNU/Linux 13 x86_64 컨테이너 · 2026-12-15 (KST)
@@ -59,7 +59,7 @@
 
 ## 3. GitHub 저장소와 첫 commit
 
-- **본인 소유 저장소:** https://github.com/kimfocus/gwaje (`week2/` 폴더에 이 앱이 그대로 들어 있다)
+- **본인 소유 저장소:** https://github.com/kimfocus/Mission (`week2/` 폴더에 이 앱이 그대로 들어 있다)
 - **정상 실행 상태를 기록한 commit:** `e30d908` — `chore: verify first Flutter run (week2)`
   - 이 커밋에 화면을 만든 코드(`week2/lib/main.dart`의 `안녕하세요, Flutter!`, `2023136045 김문영`)와 위젯 테스트, `evidence/` 로그가 함께 들어 있다.
   - 화면 PNG(`evidence/first_run.png`)와 테스트 로그는 같은 커밋의 코드에서 나온 결과다(캡처 테스트가 그 코드를 직접 렌더한다).

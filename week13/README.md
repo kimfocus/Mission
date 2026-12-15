@@ -1,7 +1,7 @@
 # 🧪 Week 13 — 테스트 이론과 내 앱 적용 (집중로그)
 
 - **제출자:** 김문영 (2023136045) · [@kimfocus](https://github.com/kimfocus)
-- **저장소:** https://github.com/kimfocus/gwaje (`week13/`, 앱 코드 `week10/`)
+- **저장소:** https://github.com/kimfocus/Mission (`week13/`, 앱 코드 `week10/`)
 - **과제:** 《플러터 엔지니어링》 16.2~16.3절을 읽고 **테스트 범위(16.2)** 와 **AAA(16.3.1)** 를 내 앱의 사례 한 건에 적용. 기한은 14주차 수업 전.
 - **확인 환경:** Flutter 3.24.5 / Dart 3.5.4 · Linux x86_64 컨테이너 · 2026-12-15 (KST)
 

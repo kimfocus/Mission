@@ -1,7 +1,7 @@
 # 📝 Week 03 — StudyGoal 추가·완료 전환 (요구사항 컨텍스트)
 
 - **제출자:** 김문영 (2023136045) · [@kimfocus](https://github.com/kimfocus)
-- **저장소:** https://github.com/kimfocus/gwaje (`week3/`)
+- **저장소:** https://github.com/kimfocus/Mission (`week3/`)
 - **프로젝트:** `week03_goal_lab` — 강의에서 제공한 `starter_main.dart` 구조 유지
 - **확인 환경:** Flutter 3.24.5 / Dart 3.5.4 · Linux x86_64 컨테이너 · 2026-12-15 (KST)
 
@@ -49,7 +49,7 @@
 - **커밋:** `05bd6a3` — `feat: implement StudyGoal add and toggle acceptance criteria (week3)`
   - 변경 파일: `lib/main.dart`, `lib/study_goal_app.dart`, `test/study_goal_test.dart`, `test/golden_test.dart`, `evidence/`(PNG·로그), `FEATURE_CONTEXT.md`
   - 커밋 메시지 아래 본문에 "제공 코드에서 `_toggleGoal` TODO만 채우고 `_addGoal`은 유지, `TextField`에 20자 제한 추가"를 적었다.
-- **저장소:** https://github.com/kimfocus/gwaje (`week3/`)
+- **저장소:** https://github.com/kimfocus/Mission (`week3/`)
 
 ### `_toggleGoal` 구현 (TODO 완성)
 

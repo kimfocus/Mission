@@ -66,7 +66,7 @@
 
 | 항목 | 내용 |
 |---|---|
-| 저장소 | https://github.com/kimfocus/gwaje (`week3/`) |
+| 저장소 | https://github.com/kimfocus/Mission (`week3/`) |
 | 기능 커밋 | `feat: implement StudyGoal add and toggle acceptance criteria (week3)` |
 | 변경 파일 | `lib/main.dart`, `lib/study_goal_app.dart`, `test/study_goal_test.dart`, `test/golden_test.dart`, `evidence/*` |
 | `flutter analyze` | 오류 0 · 경고 0 · 정보 0 (`No issues found!`, 종료 코드 0) — [`evidence/analyze.txt`](evidence/analyze.txt) |
