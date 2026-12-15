@@ -29,6 +29,8 @@
 
 바꾸지 않은 것: `fetchNotice`(모의 서비스, 1초 지연, `NOTICE_UNAVAILABLE`), `_failNext` 동작, `_requestCount` 증가 위치, 화면 구조·문구, `mounted` 검사, 중복 요청 차단, `debugPrint`. **새 패키지 없음**(`pubspec.yaml` 의존성 변화 없음).
 
+- **분석 설정 변경 1건:** 선택 활동 예제 `optional/stream_controller.dart`·`optional/isolate_native.dart`는 콘솔에서 `dart run`으로 실행하며 결과를 `print`로 출력하는 것이 목적이라, 앱 코드와 같은 린트(`avoid_print`)가 어긋난다. 두 파일을 고치지 않고 `analysis_options.yaml`의 `analyzer.exclude`에 `optional/**`를 넣어 **앱 코드 분석 결과와 섞이지 않게** 했다(이유를 그 파일에 주석으로 적었다).
+
 > 코드를 읽으며 확인한 사실: `_failNext`는 요청 뒤 **자동으로 꺼지지 않는다**(`final fail = _failNext;`로 복사만 한다). 그래서 AC4의 재시도 성공은 스위치를 OFF로 되돌린 뒤 확인해야 한다 — `ac_check.md` 1장에 적었다.
 
 ## 3. AC1–AC5 결과 요약

@@ -106,8 +106,7 @@ class _StudyBoardPageState extends State<StudyBoardPage> {
     });
   }
 
-  int get _totalMinutes =>
-      _items.fold(0, (sum, item) => sum + item.minutes);
+  int get _totalMinutes => _items.fold(0, (sum, item) => sum + item.minutes);
 
   @override
   Widget build(BuildContext context) {
@@ -139,7 +138,9 @@ class _StudyBoardPageState extends State<StudyBoardPage> {
                 child: Row(
                   children: [
                     Icon(
-                      _isFocusing ? Icons.local_fire_department : Icons.timer_outlined,
+                      _isFocusing
+                          ? Icons.local_fire_department
+                          : Icons.timer_outlined,
                       color: _isFocusing
                           ? theme.colorScheme.error
                           : theme.colorScheme.primary,

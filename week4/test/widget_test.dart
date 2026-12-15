@@ -30,7 +30,8 @@ void main() {
     expect(find.text('운영체제'), findsNothing);
 
     // Act: 목록을 위로 끌어 올린다.
-    await tester.drag(find.byKey(const Key('study-list')), const Offset(0, -400));
+    await tester.drag(
+        find.byKey(const Key('study-list')), const Offset(0, -400));
     await tester.pumpAndSettle();
 
     // Assert: 마지막 항목과 분 표시가 보인다.

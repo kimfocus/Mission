@@ -18,8 +18,7 @@ void main() {
     expect(find.byIcon(Icons.radio_button_unchecked), findsNWidgets(2));
   });
 
-  testWidgets('AC2·AC3: 완료하면 문구·아이콘·남은 수가 함께 바뀌고, 다시 누르면 원복된다',
-      (tester) async {
+  testWidgets('AC2·AC3: 완료하면 문구·아이콘·남은 수가 함께 바뀌고, 다시 누르면 원복된다', (tester) async {
     await tester.pumpWidget(const Week05App());
 
     // Act 1: 첫 항목의 '완료'를 누른다.

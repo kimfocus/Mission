@@ -1,0 +1,5 @@
+Formatted lib/main.dart
+Formatted test/golden_test.dart
+Formatted test/widget_test.dart
+Formatted 3 files (3 changed) in 0.29 seconds.
+format exit=0

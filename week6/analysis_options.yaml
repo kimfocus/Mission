@@ -9,6 +9,13 @@
 # packages, and plugins designed to encourage good coding practices.
 include: package:flutter_lints/flutter.yaml
 
+analyzer:
+  # optional/ 은 콘솔에서 `dart run`으로 실행하는 강의 제공 예제다.
+  # 결과를 print로 출력하는 것이 목적이라 앱 코드(lib/test)의 린트 기준과 맞지 않는다.
+  # 앱 분석 결과와 섞이지 않도록 이 폴더만 제외한다.
+  exclude:
+    - optional/**
+
 linter:
   # The lint rules applied to this project can be customized in the
   # section below to disable rules from the `package:flutter_lints/flutter.yaml`

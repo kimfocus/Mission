@@ -60,7 +60,8 @@ void main() {
   testWidgets('AC2: 스크롤 뒤 화면을 캡처한다', (tester) async {
     await _pumpApp(tester);
 
-    await tester.drag(find.byKey(const Key('study-list')), const Offset(0, -400));
+    await tester.drag(
+        find.byKey(const Key('study-list')), const Offset(0, -400));
     await tester.pumpAndSettle();
 
     expect(find.text('운영체제'), findsOneWidget);

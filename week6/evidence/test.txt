@@ -17,19 +17,19 @@ NOTICE_RESULT: 6주차 실습 자료가 열렸습니다.
 00:03 +2: /workspace/gwaje/week6/test/notice_test.dart: 확장: 요청 중 화면 제거 뒤 예외 없음                                                                                                                         
 00:03 +3: /workspace/gwaje/week6/test/notice_test.dart: 확장: 요청 중 화면 제거 뒤 예외 없음                                                                                                                         
 00:03 +3: loading /workspace/gwaje/week6/test/golden_test.dart                                                                                                                                         
-00:03 +3: /workspace/gwaje/week6/test/golden_test.dart: 초기·AC1·AC2: idle → loading → success                                                                                                           
+00:04 +3: loading /workspace/gwaje/week6/test/golden_test.dart                                                                                                                                         
 00:04 +3: /workspace/gwaje/week6/test/golden_test.dart: 초기·AC1·AC2: idle → loading → success                                                                                                           
 00:04 +3: /workspace/gwaje/week6/test/golden_test.dart: 초기·AC1·AC2: idle → loading → success                                                                                                           
 NOTICE_RESULT: 6주차 실습 자료가 열렸습니다.
 
 00:04 +4: /workspace/gwaje/week6/test/golden_test.dart: 초기·AC1·AC2: idle → loading → success                                                                                                           
 00:04 +4: /workspace/gwaje/week6/test/golden_test.dart: AC3·AC4: 실패 → 스위치 OFF → 재시도 성공                                                                                                                 
-00:04 +4: /workspace/gwaje/week6/test/golden_test.dart: AC3·AC4: 실패 → 스위치 OFF → 재시도 성공                                                                                                                 
+00:05 +4: /workspace/gwaje/week6/test/golden_test.dart: AC3·AC4: 실패 → 스위치 OFF → 재시도 성공                                                                                                                 
+00:05 +4: /workspace/gwaje/week6/test/golden_test.dart: AC3·AC4: 실패 → 스위치 OFF → 재시도 성공                                                                                                                 
 NOTICE_LOAD_FAILED: Exception: NOTICE_UNAVAILABLE
 NOTICE_RESULT: 6주차 실습 자료가 열렸습니다.
 
-00:04 +5: /workspace/gwaje/week6/test/golden_test.dart: AC3·AC4: 실패 → 스위치 OFF → 재시도 성공                                                                                                                 
-00:04 +5: /workspace/gwaje/week6/test/golden_test.dart: AC5: 로딩 중 연타해도 요청은 한 번                                                                                                                         
+00:05 +5: /workspace/gwaje/week6/test/golden_test.dart: AC3·AC4: 실패 → 스위치 OFF → 재시도 성공                                                                                                                 
 00:05 +5: /workspace/gwaje/week6/test/golden_test.dart: AC5: 로딩 중 연타해도 요청은 한 번                                                                                                                         
 00:05 +5: /workspace/gwaje/week6/test/golden_test.dart: AC5: 로딩 중 연타해도 요청은 한 번                                                                                                                         
 NOTICE_RESULT: 6주차 실습 자료가 열렸습니다.

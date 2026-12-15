@@ -98,8 +98,7 @@ class _NoticePageState extends State<NoticePage> {
                         },
                 ),
                 const SizedBox(height: 24),
-                if (_status == LoadStatus.idle)
-                  const Text('버튼을 눌러 공지를 불러오세요.'),
+                if (_status == LoadStatus.idle) const Text('버튼을 눌러 공지를 불러오세요.'),
                 if (loading) ...[
                   const Center(child: CircularProgressIndicator()),
                   const SizedBox(height: 12),
@@ -111,9 +110,8 @@ class _NoticePageState extends State<NoticePage> {
                 FilledButton(
                   key: const Key('load'),
                   onPressed: loading ? null : loadNotice,
-                  child: Text(_status == LoadStatus.failure
-                      ? '다시 시도'
-                      : '공지 불러오기'),
+                  child:
+                      Text(_status == LoadStatus.failure ? '다시 시도' : '공지 불러오기'),
                 ),
               ],
             ),

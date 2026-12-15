@@ -1,0 +1,3 @@
+Formatted test/study_goal_test.dart
+Formatted 4 files (1 changed) in 0.28 seconds.
+format exit=0

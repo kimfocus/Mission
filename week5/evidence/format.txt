@@ -1,0 +1,3 @@
+Formatted test/widget_test.dart
+Formatted 3 files (1 changed) in 0.25 seconds.
+format exit=0

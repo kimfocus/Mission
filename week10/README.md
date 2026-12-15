@@ -47,9 +47,9 @@ lib/
 | AC3 | 빈 값/0/241 → 저장 안 됨 + 안내, 합계 불변 | 같음 | **통과** | [`evidence/ac3_validation.png`](evidence/ac3_validation.png) |
 | AC4 | `자료구조` 필터 → 1건, 요약 유지, `전체` 복귀 3건 | 같음 | **통과** | [`evidence/ac4_filter.png`](evidence/ac4_filter.png) |
 | AC5 | 타이머 150초 기록 → `1시간 17분` · `64%` · 4건 | 같음 | **통과** | [`evidence/ac5_timer.png`](evidence/ac5_timer.png), [`evidence/ac6_after_save.png`](evidence/ac6_after_save.png) |
-| AC6 | 타이머 30초 기록 → 저장 안 됨 + `1분 이상 측정해야...` | 같음 | **통과** | `evidence/test.txt` |
+| AC6 | 타이머 30초 기록 → 저장 안 됨 + `1분 이상 측정해야...` | 같음 | **통과** | `evidence/test_all.txt`(AC6 테스트) |
 | AC7 | 기록이 없는 날 → `0분`·`0%`·`남은 2시간`·빈 상태 안내 | 같음 | **통과** | [`evidence/ac7_empty.png`](evidence/ac7_empty.png) |
-| AC8 | 주간 막대에 `이번 주 3시간`과 요일 7칸 | 같음 | **통과** | [`evidence/ac1_today.png`](evidence/ac1_today.png), `test.txt` |
+| AC8 | 주간 막대에 `이번 주 3시간`과 요일 7칸 | 같음 | **통과** | [`evidence/ac1_today.png`](evidence/ac1_today.png), `test_all.txt` |
 
 > 위 "통과"는 **자동 테스트**(`flutter test` 전체 30건 = 단위 18 + 위젯 8 + 캡처 4)가 읽은 값이다. **에뮬레이터·실기기에서 손으로 눌러 본 결과는 미실행**이다(아래 6장).
 

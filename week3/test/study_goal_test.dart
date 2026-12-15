@@ -74,9 +74,7 @@ void main() {
     await _addGoal(tester, '플러터위젯트리상태관리실습과제확인용문자열');
 
     // Assert: 목록의 제목은 앞에서부터 20자다.
-    final title = tester
-        .widget<Text>(find.text('플러터위젯트리상태관리실습과제확인용문자'))
-        .data;
+    final title = tester.widget<Text>(find.text('플러터위젯트리상태관리실습과제확인용문자')).data;
     expect(title!.length, 20);
     expect(find.text('미완료'), findsOneWidget);
   });
