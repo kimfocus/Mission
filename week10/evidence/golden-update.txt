@@ -1,0 +1,15 @@
+
+00:00 +0: loading /workspace/gwaje/week10/test/golden_test.dart                                                                                                                                        
+00:01 +0: loading /workspace/gwaje/week10/test/golden_test.dart                                                                                                                                        
+00:02 +0: loading /workspace/gwaje/week10/test/golden_test.dart                                                                                                                                        
+00:02 +0: AC1·AC2·AC3: 오늘 화면 → 추가 → 입력 오류                                                                                                                                                              
+00:03 +0: AC1·AC2·AC3: 오늘 화면 → 추가 → 입력 오류                                                                                                                                                              
+00:04 +0: AC1·AC2·AC3: 오늘 화면 → 추가 → 입력 오류                                                                                                                                                              
+00:04 +1: AC1·AC2·AC3: 오늘 화면 → 추가 → 입력 오류                                                                                                                                                              
+00:04 +1: AC4: 과목 필터 화면                                                                                                                                                                                
+00:04 +2: AC4: 과목 필터 화면                                                                                                                                                                                
+00:04 +2: AC5·AC6: 타이머 측정 → 기록                                                                                                                                                                         
+00:04 +3: AC5·AC6: 타이머 측정 → 기록                                                                                                                                                                         
+00:05 +3: AC5·AC6: 타이머 측정 → 기록                                                                                                                                                                         
+00:05 +3: All tests passed!                                                                                                                                                                            
+golden-update exit=0
